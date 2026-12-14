@@ -420,9 +420,11 @@ body:has(.hub-hero) .hub-hero .cache-note{display:block!important;min-height:0!i
 
 .upcoming-pinzoro-banner{position:relative;display:flex;flex-direction:column;justify-content:center;overflow:hidden;min-height:220px;background:#100919;border-radius:10px;color:#fff;text-decoration:none}.upcoming-pinzoro-banner img{display:block;width:100%;height:auto}.upcoming-pinzoro-banner span{padding:16px 18px;color:#dac4f5;font-size:12px;font-weight:800;letter-spacing:.04em}.upcoming-pinzoro-banner:hover{box-shadow:0 0 24px rgba(157,62,234,.3)}
 
-.pinzoro-series-card{--wipe-image:url('/tournaments/pinzoro-cup/header.png')}
+.pinzoro-series-card{--wipe-image:url('/tournaments/pinzoro-cup/card-art.png');--wipe-image-position:center 48%}
 .melatonin-series-card{--wipe-image:url('/tournaments/studore-melatonin-cup/header.png')}
 #past-tournaments .pinzoro-series-card::before,#past-tournaments .melatonin-series-card::before{background-image:var(--wipe-image)}
 #past-tournaments .pinzoro-series-card h2,#past-tournaments .melatonin-series-card h2{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
 #past-tournaments .pinzoro-series-card>div,#past-tournaments .melatonin-series-card>div{position:static}
 #past-tournaments .pinzoro-series-card .tournament-card-subtitle,#past-tournaments .melatonin-series-card .tournament-card-subtitle{position:absolute;right:16px;bottom:14px;margin:0;font-size:15px;font-weight:950;letter-spacing:.08em;-webkit-text-stroke:1px #050505;paint-order:stroke fill;text-shadow:0 2px 3px #000,0 3px 12px rgba(0,0,0,.95)}
+
+#past-tournaments .pinzoro-series-card{background:#000}#past-tournaments .pinzoro-series-card::before{background-color:#000;background-size:90% auto;background-position:center 48%;background-repeat:no-repeat}
