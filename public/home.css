@@ -420,10 +420,9 @@ body:has(.hub-hero) .hub-hero .cache-note{display:block!important;min-height:0!i
 
 .upcoming-pinzoro-banner{position:relative;display:flex;flex-direction:column;justify-content:center;overflow:hidden;min-height:220px;background:#100919;border-radius:10px;color:#fff;text-decoration:none}.upcoming-pinzoro-banner img{display:block;width:100%;height:auto}.upcoming-pinzoro-banner span{padding:16px 18px;color:#dac4f5;font-size:12px;font-weight:800;letter-spacing:.04em}.upcoming-pinzoro-banner:hover{box-shadow:0 0 24px rgba(157,62,234,.3)}
 
-#past-tournaments .season-card.card-link.completed-november-card{position:relative;isolation:isolate;display:block;padding:0;min-height:168px;overflow:hidden;background:#100919;transition:transform .35s ease,box-shadow .35s ease}
-#past-tournaments .completed-november-card img{position:absolute;inset:0;display:block;width:100%;height:100%;object-fit:cover;transition:transform .55s cubic-bezier(.22,1,.36,1),filter .35s ease}
-#past-tournaments .completed-november-card::after{content:"";position:absolute;inset:0;z-index:1;pointer-events:none;background:linear-gradient(115deg,transparent 25%,rgba(255,255,255,.22) 48%,transparent 65%);transform:translateX(-120%);transition:transform .65s ease}
-#past-tournaments .completed-november-card>span{position:absolute;z-index:2;right:18px;bottom:14px;color:white;font-size:14px;font-weight:900;text-shadow:0 2px 5px #000,0 0 4px #000}
-@media(hover:hover){#past-tournaments .completed-november-card:hover{transform:translateY(-4px);box-shadow:0 16px 32px rgba(41,15,64,.3)}#past-tournaments .completed-november-card:hover img{transform:scale(1.045);filter:brightness(1.08)}#past-tournaments .completed-november-card:hover::after{transform:translateX(120%)}}
-#past-tournaments .completed-november-card:focus-visible{outline:3px solid #9b68d0;outline-offset:4px}
-@media(prefers-reduced-motion:reduce){#past-tournaments .completed-november-card,#past-tournaments .completed-november-card img,#past-tournaments .completed-november-card::after{transition:none}}
+.pinzoro-series-card{--wipe-image:url('/tournaments/pinzoro-cup/header.png')}
+.melatonin-series-card{--wipe-image:url('/tournaments/studore-melatonin-cup/header.png')}
+#past-tournaments .pinzoro-series-card::before,#past-tournaments .melatonin-series-card::before{background-image:var(--wipe-image)}
+#past-tournaments .pinzoro-series-card h2,#past-tournaments .melatonin-series-card h2{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+#past-tournaments .pinzoro-series-card>div,#past-tournaments .melatonin-series-card>div{position:static}
+#past-tournaments .pinzoro-series-card .tournament-card-subtitle,#past-tournaments .melatonin-series-card .tournament-card-subtitle{position:absolute;right:16px;bottom:14px;margin:0;font-size:15px;font-weight:950;letter-spacing:.08em;-webkit-text-stroke:1px #050505;paint-order:stroke fill;text-shadow:0 2px 3px #000,0 3px 12px rgba(0,0,0,.95)}
