@@ -122,3 +122,7 @@
 /tournaments/studore-dopamine-cup/st.webp /tournaments/studore-dopamine-cup/flyer.webp 301
 /tournaments/bobs-league-the-rush/rushbana-.webp /tournaments/bobs-league-the-rush/social-card.webp 301
 /tournaments/bobs-league-the-rush/HO5qOfvWMAA2ntj.webp /tournaments/bobs-league-the-rush/official-flyer.webp 301
+
+# Withdrawn event; source preserved in drafts.
+/tournaments/sanmi-ittai / 302
+/tournaments/sanmi-ittai/* / 302
