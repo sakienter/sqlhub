@@ -429,4 +429,4 @@ body:has(.hub-hero) .hub-hero .cache-note{display:block!important;min-height:0!i
 
 #past-tournaments .pinzoro-series-card{background:#000}#past-tournaments .pinzoro-series-card::before{background-color:#000;background-size:90% auto;background-position:center 48%;background-repeat:no-repeat}
 
-#past-tournaments .bounty-hunt-cup-card{background:#000;--wipe-image-position:center}#past-tournaments .bounty-hunt-cup-card::before{background-color:#000;background-image:var(--wipe-image);background-size:auto 90%;background-position:center;background-repeat:no-repeat}
+#past-tournaments .bounty-hunt-cup-card{background:#161719;--wipe-image-position:center}#past-tournaments .bounty-hunt-cup-card::before{background-color:#161719;background-image:var(--wipe-image),radial-gradient(ellipse at center,#303237,#111214);background-size:auto 90%,cover;background-position:center;background-repeat:no-repeat}
