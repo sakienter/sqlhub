@@ -443,3 +443,5 @@ body:has(.hub-hero) .hub-hero .cache-note{display:block!important;min-height:0!i
 #past-tournaments .season-card.image-wipe-card>div{position:static}
 #past-tournaments .season-card .tournament-card-subtitle,#past-tournaments .season-card .duo-card-date{position:absolute;z-index:2;top:auto;left:auto;right:16px;bottom:14px;display:block;width:max-content;max-width:calc(100% - 32px);margin:0;padding:0;background:transparent;border:0;box-shadow:none;color:#fff;font-size:15px;font-weight:950;line-height:1.3;letter-spacing:.04em;text-align:right;-webkit-text-stroke:1px #050505;paint-order:stroke fill;text-shadow:0 2px 3px #000,0 3px 12px rgba(0,0,0,.9);transform:none}
 #past-tournaments .season-card:hover .tournament-card-subtitle{transform:none}
+
+.glhf-series-card{--wipe-image:url('/tournaments/glhf-cup/header.png')}#past-tournaments .glhf-series-card::before{background-image:var(--wipe-image);background-position:center}
