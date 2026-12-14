@@ -1,0 +1,6 @@
+.section-title{margin:0}
+.tournament-details{margin:0}
+.tournament-details>div{display:grid;grid-template-columns:100px minmax(0,1fr);gap:12px;padding:6px 0;line-height:1.55}
+.tournament-details dt{color:#687782;font-size:14px;font-weight:750}
+.tournament-details dd{margin:0;font-size:15px;font-weight:750;overflow-wrap:anywhere}
+@media(max-width:640px){.tournament-details>div{grid-template-columns:80px minmax(0,1fr);gap:8px}}
