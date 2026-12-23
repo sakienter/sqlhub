@@ -445,3 +445,5 @@ body:has(.hub-hero) .hub-hero .cache-note{display:block!important;min-height:0!i
 #past-tournaments .season-card:hover .tournament-card-subtitle{transform:none}
 
 .glhf-series-card{--wipe-image:url('/tournaments/glhf-cup/header.png')}#past-tournaments .glhf-series-card::before{background-image:var(--wipe-image);background-position:center}
+
+#current-season .upcoming-empty-banner{min-height:0;aspect-ratio:2048/1136;box-sizing:border-box;height:100%;padding:24px;border-radius:10px}#current-season .upcoming-empty-banner h2{font-size:clamp(28px,4vw,54px);line-height:1.15}@media(max-width:640px){#current-season .upcoming-empty-banner{height:auto}}
